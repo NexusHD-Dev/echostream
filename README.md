@@ -14,7 +14,7 @@
 
 [**Open EchoStream →**](https://moviedeck.xyz)
 
-![EchoStream home page](assets/screenshots/home.jpg)
+![EchoStream home page](assets/screenshots/Screenshot%20From%202026-12-03%2006-30-15.png)
 
 </div>
 
